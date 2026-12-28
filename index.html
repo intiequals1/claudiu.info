@@ -36,7 +36,8 @@
     #notes-status{font-size:.92rem;color:var(--accent);margin-top:12px}
     .footer{margin-top:36px;color:var(--muted);font-size:.9rem;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
     .footer .doc-link{margin-left:auto}
-    .kofi-panel{text-align:center}.kofi-panel p{text-align:center;margin-bottom:18px}
+    .kofi-panel{text-align:center}.kofi-panel p{text-align:center;margin:0 auto 18px}
+    .kofi-btn{display:inline-block;padding:9px 20px;border-radius:12px;background:rgba(100,240,200,.14);border:1px solid rgba(100,240,200,.45);color:var(--accent);font-weight:600;text-decoration:none;transition:.2s}.kofi-btn:hover{background:rgba(100,240,200,.26);border-color:var(--accent)}
     .site-footer{margin-top:48px;border-top:1px solid rgba(255,255,255,.12);padding-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
     .site-footer h3{font-size:.9rem;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);margin:0 0 12px}
     .site-footer p,.site-footer address{font-style:normal;color:var(--muted);font-size:.88rem;line-height:1.7;margin:0}
@@ -104,7 +105,7 @@
   <section class="panel kofi-panel">
     <h2>Support my Skills!</h2>
     <p>Wenn dir diese Lernressourcen helfen, freue ich mich &uuml;ber einen kleinen Kaffee &#x2615; &mdash; jeder Betrag ist willkommen.</p>
-    <a href="https://ko-fi.com/X2E020V0PY" target="_blank" rel="noopener"><img height="36" style="border:0px;height:36px;" src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" border="0" alt="Buy Me a Coffee at ko-fi.com"></a>
+    <a class="kofi-btn" href="https://ko-fi.com/X2E020V0PY" target="_blank" rel="noopener">&#x2615;&nbsp; Auf Ko-fi unterst&uuml;tzen</a>
   </section>
 
   <footer>
@@ -135,6 +136,7 @@
       <span>&copy; 2026 claudiu.info &middot; Claudiu Dangulea</span>
       <span>&middot;</span>
       <a href="./impressum/">Impressum</a>
+      <a href="./datenschutz/">Datenschutz</a>
       <a href="./dokumentation/">Dokumentation</a>
       <a href="https://paypal.me/ClaudiuDangulea" target="_blank" rel="noopener">PayPal Support</a>
     </div>

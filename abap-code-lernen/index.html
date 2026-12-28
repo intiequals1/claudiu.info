@@ -112,7 +112,7 @@ ENDLOOP.</code></pre><p>Dieses Beispiel zeigt eine einfache interne Tabelle und 
 <p id="notes-status"></p>
 </section>
 
-<div class="footer"><a href="../">Zurück zur Übersicht</a> · <a href="../impressum/">Impressum</a> · <a href="../dokumentation/">Dokumentation der Seitenerstellung</a></div>
+<div class="footer"><a href="../">Zurück zur Übersicht</a> · <a href="../impressum/">Impressum</a> · <a href="../datenschutz/">Datenschutz</a> · <a href="../dokumentation/">Dokumentation der Seitenerstellung</a></div>
 </main>
 <script>
 (function(){const k="claudiu-info-notes-"+location.pathname,t=document.getElementById("personal-notes"),s=document.getElementById("notes-status");t.value=localStorage.getItem(k)||"";function m(x){s.textContent=x}document.getElementById("save-notes").onclick=()=>{try{localStorage.setItem(k,t.value);m("Notizen wurden lokal im Browser gespeichert.")}catch(e){m("Lokales Speichern war nicht möglich. Bitte als TXT herunterladen.")}};document.getElementById("download-notes").onclick=()=>{const b=new Blob([t.value||""],{type:"text/plain;charset=utf-8"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download="abap-code-notizen-"+new Date().toISOString().slice(0,10)+".txt";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(u);m("TXT-Datei wurde zum Download vorbereitet.")};document.getElementById("copy-notes").onclick=async()=>{try{await navigator.clipboard.writeText(t.value);m("Notizen wurden kopiert.")}catch(e){t.focus();t.select();document.execCommand("copy");m("Notizen wurden kopiert.")}}})();

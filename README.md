@@ -24,6 +24,7 @@ Die Seite ist bewusst einfach gehalten:
 ├── abap-code-lernen/
 ├── btp-abap-trial/
 ├── cds-views/
+├── datenschutz/
 ├── dokumentation/
 ├── impressum/
 ├── integration-erweiterungen/
@@ -68,6 +69,10 @@ Die Seite `dokumentation/` dokumentiert die Erstellung und Weiterentwicklung die
 ### Impressum
 
 Die Seite `impressum/` enthält die rechtlich relevanten Angaben zum Seitenbetreiber.
+
+### Datenschutz
+
+Die Seite `datenschutz/` beschreibt, welche Daten beim Aufruf verarbeitet werden. Werden externe Inhalte eingebunden, muss sie angepasst werden.
 
 ## Offizielle Lernressourcen
 
